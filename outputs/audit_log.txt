@@ -1,0 +1,175 @@
+Pass 1: reading all rasters ...
+  Year1 Plan1: valid 316,873 / 3,794,640  max 10.27 m
+  Year1 Plan2: valid 87,542 / 3,794,640  max 6.54 m
+  Year1 Plan3: valid 125,864 / 3,794,640  max 8.12 m
+  Year1 Plan4: valid 191,104 / 3,794,640  max 9.07 m
+  Year1 Plan5: valid 365,088 / 3,794,640  max 10.85 m
+  Year1 Plan6: valid 305,603 / 3,794,640  max 10.12 m
+  Year1 Plan7: valid 341,120 / 3,794,640  max 10.52 m
+  Year1 Plan8: valid 365,874 / 3,794,640  max 10.86 m
+  Year1 Plan9: valid 63,951 / 3,794,640  max 3.59 m
+  Year1 Plan10: valid 64,412 / 3,794,640  max 3.70 m
+  Year2 Plan1: valid 321,131 / 3,794,640  max 10.37 m
+  Year2 Plan2: valid 87,287 / 3,794,640  max 6.54 m
+  Year2 Plan3: valid 125,690 / 3,794,640  max 8.15 m
+  Year2 Plan4: valid 195,491 / 3,794,640  max 9.16 m
+  Year2 Plan5: valid 265,908 / 3,794,640  max 9.87 m
+  Year2 Plan6: valid 308,807 / 3,794,640  max 10.18 m
+  Year2 Plan7: valid 341,309 / 3,794,640  max 10.56 m
+  Year2 Plan8: valid 365,543 / 3,794,640  max 10.89 m
+  Year2 Plan9: valid 385,452 / 3,794,640  max 11.17 m
+  Year2 Plan10: valid 408,285 / 3,794,640  max 11.42 m
+  Year3 Plan1: valid 133,858 / 3,794,640  max 8.37 m
+  Year3 Plan2: valid 74,733 / 3,794,640  max 5.39 m
+  Year3 Plan3: valid 89,774 / 3,794,640  max 6.74 m
+  Year3 Plan4: valid 210,694 / 3,794,640  max 9.36 m
+  Year3 Plan5: valid 289,527 / 3,794,640  max 10.05 m
+  Year3 Plan6: valid 284,368 / 3,794,640  max 9.95 m
+  Year3 Plan7: valid 328,410 / 3,794,640  max 10.40 m
+  Year3 Plan8: valid 358,968 / 3,794,640  max 10.78 m
+  Year3 Plan9: valid 381,695 / 3,794,640  max 11.11 m
+  Year3 Plan10: valid 405,716 / 3,794,640  max 11.39 m
+  Year4 Plan1: valid 180,242 / 3,794,640  max 8.96 m
+  Year4 Plan2: valid 83,609 / 3,794,640  max 6.20 m
+  Year4 Plan3: valid 99,585 / 3,794,640  max 7.32 m
+  Year4 Plan4: valid 124,808 / 3,794,640  max 8.10 m
+  Year4 Plan5: valid 151,929 / 3,794,640  max 8.73 m
+  Year4 Plan6: valid 169,169 / 3,794,640  max 8.79 m
+  Year4 Plan7: valid 212,925 / 3,794,640  max 9.28 m
+  Year4 Plan8: valid 242,723 / 3,794,640  max 9.60 m
+  Year4 Plan9: valid 276,490 / 3,794,640  max 9.87 m
+  Year4 Plan10: valid 291,203 / 3,794,640  max 10.00 m
+  Year5 Plan1: valid 231,187 / 3,794,640  max 9.46 m
+  Year5 Plan2: valid 90,812 / 3,794,640  max 6.74 m
+  Year5 Plan3: valid 138,256 / 3,794,640  max 8.44 m
+  Year5 Plan4: valid 202,017 / 3,794,640  max 9.17 m
+  Year5 Plan5: valid 263,490 / 3,794,640  max 9.77 m
+  Year5 Plan6: valid 282,452 / 3,794,640  max 9.90 m
+  Year5 Plan7: valid 282,452 / 3,794,640  max 9.90 m
+  Year5 Plan8: valid 336,711 / 3,794,640  max 10.43 m
+  Year5 Plan9: valid 360,459 / 3,794,640  max 10.75 m
+  Year5 Plan10: valid 379,808 / 3,794,640  max 11.03 m
+  Year6 Plan1: valid 65,826 / 3,794,640  max 4.37 m
+  Year6 Plan2: valid 82,567 / 3,794,640  max 6.12 m
+  Year6 Plan3: valid 97,490 / 3,794,640  max 7.23 m
+  Year6 Plan4: valid 121,481 / 3,794,640  max 8.02 m
+  Year6 Plan5: valid 145,538 / 3,794,640  max 8.65 m
+  Year6 Plan6: valid 157,024 / 3,794,640  max 8.69 m
+  Year6 Plan7: valid 206,633 / 3,794,640  max 9.22 m
+  Year6 Plan8: valid 232,092 / 3,794,640  max 9.54 m
+  Year6 Plan9: valid 282,281 / 3,794,640  max 9.93 m
+  Year6 Plan10: valid 282,281 / 3,794,640  max 9.93 m
+  Year7 Plan1: valid 408,015 / 3,794,640  max 11.36 m
+  Year7 Plan2: valid 107,218 / 3,794,640  max 7.65 m
+  Year7 Plan3: valid 144,714 / 3,794,640  max 8.61 m
+  Year7 Plan4: valid 204,786 / 3,794,640  max 9.24 m
+  Year7 Plan5: valid 341,247 / 3,794,640  max 10.54 m
+  Year7 Plan6: valid 348,999 / 3,794,640  max 10.62 m
+  Year7 Plan7: valid 348,999 / 3,794,640  max 10.62 m
+  Year7 Plan8: valid 401,961 / 3,794,640  max 11.34 m
+  Year7 Plan9: valid 383,953 / 3,794,640  max 11.12 m
+  Year7 Plan10: valid 324,004 / 3,794,640  max 10.32 m
+  Year8 Plan1: valid 306,513 / 3,794,640  max 10.17 m
+  Year8 Plan2: valid 100,544 / 3,794,640  max 7.36 m
+  Year8 Plan3: valid 143,001 / 3,794,640  max 8.57 m
+  Year8 Plan4: valid 211,735 / 3,794,640  max 9.32 m
+  Year8 Plan5: valid 279,211 / 3,794,640  max 9.94 m
+  Year8 Plan6: valid 295,588 / 3,794,640  max 10.03 m
+  Year8 Plan7: valid 315,649 / 3,794,640  max 10.22 m
+  Year8 Plan8: valid 347,458 / 3,794,640  max 10.58 m
+  Year8 Plan9: valid 370,222 / 3,794,640  max 10.90 m
+  Year8 Plan10: valid 390,376 / 3,794,640  max 11.18 m
+  Year9 Plan1: valid 112,275 / 3,794,640  max 7.78 m
+  Year9 Plan2: valid 73,603 / 3,794,640  max 5.29 m
+  Year9 Plan3: valid 83,728 / 3,794,640  max 6.22 m
+  Year9 Plan4: valid 83,728 / 3,794,640  max 6.22 m
+  Year9 Plan5: valid 92,666 / 3,794,640  max 6.95 m
+  Year9 Plan6: valid 106,380 / 3,794,640  max 7.59 m
+  Year9 Plan7: valid 127,059 / 3,794,640  max 8.13 m
+  Year9 Plan8: valid 138,224 / 3,794,640  max 8.43 m
+  Year9 Plan9: valid 158,251 / 3,794,640  max 8.69 m
+  Year9 Plan10: valid 193,402 / 3,794,640  max 9.05 m
+  Year10 Plan1: valid 195,196 / 3,794,640  max 9.17 m
+  Year10 Plan2: valid 84,565 / 3,794,640  max 6.30 m
+  Year10 Plan3: valid 116,202 / 3,794,640  max 7.88 m
+  Year10 Plan4: valid 129,118 / 3,794,640  max 8.25 m
+  Year10 Plan5: valid 173,706 / 3,794,640  max 8.90 m
+  Year10 Plan6: valid 182,797 / 3,794,640  max 8.92 m
+  Year10 Plan7: valid 224,121 / 3,794,640  max 9.47 m
+  Year10 Plan8: valid 263,356 / 3,794,640  max 9.78 m
+  Year10 Plan9: valid 296,821 / 3,794,640  max 10.04 m
+  Year10 Plan10: valid 307,879 / 3,794,640  max 10.17 m
+  duplicate: Year6 Plan9 == ['Y6P10'] (peak Q [2079.8, 2079.8])
+  duplicate: Year6 Plan10 == ['Y6P9'] (peak Q [2079.8, 2079.8])
+  duplicate: Year7 Plan6 == ['Y7P7'] (peak Q [2892.87, 2892.87])
+  duplicate: Year7 Plan7 == ['Y7P6'] (peak Q [2892.87, 2892.87])
+  duplicate: Year9 Plan3 == ['Y9P4'] (peak Q [953.85, 1335.39])
+  duplicate: Year9 Plan4 == ['Y9P3'] (peak Q [953.85, 1335.39])
+
+Mean log-extent residual per year (0 = consistent):
+year
+1     0.075
+2     0.056
+3     0.075
+4    -0.040
+5    -0.025
+6    -0.033
+7    -0.001
+8     0.788
+9    -0.830
+10    0.014
+
+Pass 2: terrain consistency against Year2 Plan10 ...
+
+================ SUMMARY ================
+Cases: 100  | raster 1552 x 2445 = 3,794,640 pixels
+All same shape: True | all same transform: True | CRS: ['EPSG:32644']
+Union of all flood extents: 412,204 pixels
+Median roughness ratio (diff/depth): 0.0122 (0 = identical terrain)
+
+Flagged cases:
+ year  plan split  peak_q  valid_pixels  depth_max                                                    flags
+    1     9  test 3592.98         63951   3.590217                 nonmonotonic_extent;terrain_inconsistent
+    1    10  test 3992.20         64412   3.700599                 nonmonotonic_extent;terrain_inconsistent
+    3     2 train  168.54         74733   5.393277                                     terrain_inconsistent
+    6     1 train 1039.90         65826   4.368225                 nonmonotonic_extent;terrain_inconsistent
+    6     9 train 2079.80        282281   9.932564                                  duplicate_raster_same_q
+    6    10 train 2079.80        282281   9.932564                                  duplicate_raster_same_q
+    7     6 train 2892.87        348999  10.617525                                  duplicate_raster_same_q
+    7     7 train 2892.87        348999  10.617525                                  duplicate_raster_same_q
+    8     1 train  653.00        306513  10.170284                              year_discharge_inconsistent
+    8     2 train  195.90        100544   7.364963                              year_discharge_inconsistent
+    8     3 train  326.50        143001   8.570805                              year_discharge_inconsistent
+    8     4 train  326.50        211735   9.320078                              year_discharge_inconsistent
+    8     5 train  457.10        279211   9.935194                              year_discharge_inconsistent
+    8     6 train  783.60        295588  10.025278                              year_discharge_inconsistent
+    8     7 train  979.50        315649  10.215880                              year_discharge_inconsistent
+    8     8 train 1110.10        347458  10.582350                              year_discharge_inconsistent
+    8     9 train 1240.70        370222  10.902169                              year_discharge_inconsistent
+    8    10 train 1436.60        390376  11.182880                              year_discharge_inconsistent
+    9     1 train 1907.70        112275   7.782495                              year_discharge_inconsistent
+    9     2 train  572.31         73603   5.294216         year_discharge_inconsistent;terrain_inconsistent
+    9     3 train  953.85         83728   6.220301 duplicate_raster_different_q;year_discharge_inconsistent
+    9     4 train 1335.39         83728   6.220301 duplicate_raster_different_q;year_discharge_inconsistent
+    9     5 train 1716.93         92666   6.952210                              year_discharge_inconsistent
+    9     6 train 2289.24        106380   7.592659                              year_discharge_inconsistent
+    9     7 train 2480.01        127059   8.128518                              year_discharge_inconsistent
+    9     8 train 2861.55        138224   8.426667                              year_discharge_inconsistent
+    9     9 train 3243.09        158251   8.693804                              year_discharge_inconsistent
+    9    10 train 3624.63        193402   9.045813                              year_discharge_inconsistent
+
+Saved /Users/shashikirannenavath/Downloads/Flood_Depth_Prediction/metadata/case_audit.csv
+
+Existing prediction rasters (test cases):
+                    same_grid  nodata_mask_equals_hecras_mask  file_is_geotiff
+model                                                                         
+DeepLabV3_improved       True                            True             True
+DeepLabV3_original       True                            True             True
+UNet_original            True                            True            False
+UNet_v2                  True                            True            False
+max |recomputed - logged MAE| per model:
+model
+DeepLabV3_improved    2.220446e-16
+DeepLabV3_original    3.576279e-07
+UNet_original         2.384186e-07
+UNet_v2               2.220446e-16

@@ -1,0 +1,5 @@
+Metric,Value
+Best epoch,8
+Test MAE (m),1.1812196368036076
+Test RMSE (m),1.8402003618005867
+Depth scale (m),7.910306453704834

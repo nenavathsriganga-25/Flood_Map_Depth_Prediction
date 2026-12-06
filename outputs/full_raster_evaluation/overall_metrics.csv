@@ -1,0 +1,6 @@
+Metric,Value
+Test cases,20
+Valid pixels,5032334
+Full-raster MAE (m),1.176781688955115
+Full-raster RMSE (m),1.8353643607062722
+Full-raster R2,-0.05821073289295042

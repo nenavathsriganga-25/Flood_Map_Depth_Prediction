@@ -1,0 +1,22 @@
+01:22:41 Using cached Stage-A features: /Users/shashikirannenavath/Downloads/Flood_Depth_Prediction/dataset/processed/pg_features/stage_a_features.npz
+01:22:41 Device mps | Stage-A policy 'broken+years' | 49 training cases | 10 val cases
+01:22:41 Excluded training cases: Y6P1, Y8P1, Y8P2, Y8P3, Y8P4, Y8P5, Y8P6, Y8P7, Y8P8, Y8P9, Y8P10, Y9P1, Y9P2, Y9P3, Y9P4, Y9P5, Y9P6, Y9P7, Y9P8, Y9P9, Y9P10
+01:22:42   prepared 10/49 training cases
+01:22:42   prepared 20/49 training cases
+01:22:43   prepared 30/49 training cases
+01:22:44   prepared 40/49 training cases
+01:22:45 Stage-A leave-one-year-out MAE on training cases: 0.1040 m (the error the residual network is trained to remove)
+01:22:45 Depth scale 7.950 m | bin weights 0-0.5m:0.90, 0.5-1m:1.02, 1-2m:0.74, 2-3m:1.42, 3-5m:1.19, >5m:1.54
+01:22:50 Model deeplab: 11.03 M parameters
+01:22:59 Epoch 0 (= Stage A, residual zero): val MAE 0.1130 | union MAE 0.1128 RMSE 0.1549 | CSI 0.932
+01:23:28 Epoch 01 | train loss 0.0669 m | val MAE 0.1343 RMSE 0.1663 | union MAE 0.1333 RMSE 0.1657 | CSI 0.927 | lr 0.0001 | 29s
+01:23:58 Epoch 02 | train loss 0.0675 m | val MAE 0.1265 RMSE 0.1611 | union MAE 0.1258 RMSE 0.1605 | CSI 0.929 | lr 0.0001 | 29s
+01:24:27 Epoch 03 | train loss 0.0616 m | val MAE 0.1213 RMSE 0.1582 | union MAE 0.1208 RMSE 0.1577 | CSI 0.930 | lr 0.0001 | 29s
+01:24:58 Epoch 04 | train loss 0.0653 m | val MAE 0.1365 RMSE 0.1677 | union MAE 0.1355 RMSE 0.1670 | CSI 0.926 | lr 0.0001 | 31s
+01:25:29 Epoch 05 | train loss 0.0699 m | val MAE 0.1402 RMSE 0.1705 | union MAE 0.1390 RMSE 0.1697 | CSI 0.926 | lr 0.0001 | 32s
+01:26:00 Epoch 06 | train loss 0.0610 m | val MAE 0.1284 RMSE 0.1623 | union MAE 0.1276 RMSE 0.1616 | CSI 0.928 | lr 5e-05 | 31s
+01:26:33 Epoch 07 | train loss 0.0615 m | val MAE 0.1388 RMSE 0.1693 | union MAE 0.1376 RMSE 0.1685 | CSI 0.926 | lr 5e-05 | 33s
+01:26:59 Epoch 08 | train loss 0.0640 m | val MAE 0.1387 RMSE 0.1696 | union MAE 0.1376 RMSE 0.1688 | CSI 0.926 | lr 5e-05 | 26s
+01:26:59 Early stopping
+01:27:07 Best epoch 0 (0 means the network did not beat Stage A) | wet threshold 0.001 m | val union MAE 0.1128 m
+01:27:07 Checkpoint: /Users/shashikirannenavath/Downloads/Flood_Depth_Prediction/outputs/pg/deeplab/models/pg_deeplab_best.pth

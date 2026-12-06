@@ -1,0 +1,21 @@
+00:09:05 Using cached Stage-A features: /Users/shashikirannenavath/Downloads/Flood_Depth_Prediction/dataset/processed/pg_features/stage_a_features.npz
+00:09:05 Device mps | Stage-A policy 'broken+years' | 49 training cases | 10 val cases
+00:09:05 Excluded training cases: Y6P1, Y8P1, Y8P2, Y8P3, Y8P4, Y8P5, Y8P6, Y8P7, Y8P8, Y8P9, Y8P10, Y9P1, Y9P2, Y9P3, Y9P4, Y9P5, Y9P6, Y9P7, Y9P8, Y9P9, Y9P10
+00:09:06   prepared 10/49 training cases
+00:09:07   prepared 20/49 training cases
+00:09:07   prepared 30/49 training cases
+00:09:08   prepared 40/49 training cases
+00:09:09 Depth scale 7.950 m | bin weights 0-0.5m:0.90, 0.5-1m:1.02, 1-2m:0.74, 2-3m:1.42, 3-5m:1.19, >5m:1.54
+00:09:12 Model unet: 1.97 M parameters
+00:09:21 Epoch 0 (= Stage A, residual zero): val MAE 0.1130 | union MAE 0.1128 RMSE 0.1549 | CSI 0.932
+00:09:46 Epoch 01 | train loss 0.0654 m | val MAE 0.1754 RMSE 0.2005 | union MAE 0.1726 RMSE 0.1986 | CSI 0.914 | lr 0.0003 | 25s
+00:10:07 Epoch 02 | train loss 0.0607 m | val MAE 0.1608 RMSE 0.1871 | union MAE 0.1587 RMSE 0.1857 | CSI 0.919 | lr 0.0003 | 21s
+00:10:29 Epoch 03 | train loss 0.0532 m | val MAE 0.1678 RMSE 0.1931 | union MAE 0.1654 RMSE 0.1915 | CSI 0.917 | lr 0.0003 | 21s
+00:10:50 Epoch 04 | train loss 0.0535 m | val MAE 0.2027 RMSE 0.2275 | union MAE 0.1986 RMSE 0.2246 | CSI 0.908 | lr 0.0003 | 21s
+00:11:11 Epoch 05 | train loss 0.0570 m | val MAE 0.1998 RMSE 0.2249 | union MAE 0.1958 RMSE 0.2220 | CSI 0.909 | lr 0.00015 | 21s
+00:11:32 Epoch 06 | train loss 0.0484 m | val MAE 0.1985 RMSE 0.2234 | union MAE 0.1946 RMSE 0.2206 | CSI 0.909 | lr 0.00015 | 21s
+00:11:53 Epoch 07 | train loss 0.0513 m | val MAE 0.2068 RMSE 0.2318 | union MAE 0.2025 RMSE 0.2287 | CSI 0.907 | lr 0.00015 | 21s
+00:12:16 Epoch 08 | train loss 0.0509 m | val MAE 0.2019 RMSE 0.2266 | union MAE 0.1978 RMSE 0.2237 | CSI 0.908 | lr 7.5e-05 | 23s
+00:12:16 Early stopping
+00:12:24 Best epoch 0 (0 means the network did not beat Stage A) | wet threshold 0.001 m | val union MAE 0.1128 m
+00:12:24 Checkpoint: /Users/shashikirannenavath/Downloads/Flood_Depth_Prediction/outputs/pg/unet/models/pg_unet_best.pth

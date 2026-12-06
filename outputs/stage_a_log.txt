@@ -1,0 +1,25 @@
+00:05:24 Loading 70 training rasters ...
+00:05:25   loaded 10/70
+00:05:26   loaded 20/70
+00:05:26   loaded 30/70
+00:05:27   loaded 40/70
+00:05:27   loaded 50/70
+00:05:28   loaded 60/70
+00:05:28   loaded 70/70
+00:05:28 Crop rows 394:1441, cols 284:2414 (1047 x 2130 of 1552 x 2445)
+00:05:29 Reference case Year7 Plan1 (408,015 wet pixels)
+00:05:30 Training flood envelope E: 411,626 pixels
+00:05:43 Saved /Users/shashikirannenavath/Downloads/Flood_Depth_Prediction/dataset/processed/pg_features/stage_a_features.npz (126 MB)
+00:05:43 Selecting Stage-A configuration on 10 validation cases
+      policy  bw_q  bw_v  ridge  wet_threshold    MAE_m   RMSE_m  MAE_union_m  RMSE_union_m  extent_CSI
+broken+years  0.40   0.5   0.05          0.001 0.113040 0.155074     0.112840      0.154905    0.932192
+broken+years  0.40   0.5   0.05          0.050 0.113243 0.155319     0.114127      0.156060    0.934007
+broken+years  0.40   0.5   0.05          0.100 0.113840 0.156077     0.115068      0.157321    0.929433
+broken+years  0.40   NaN   0.05          0.001 0.117711 0.160458     0.117498      0.160322    0.930970
+broken+years  0.40   NaN   0.05          0.050 0.117915 0.160694     0.118845      0.161505    0.932844
+broken+years  0.40   NaN   0.05          0.100 0.118563 0.161474     0.119907      0.162859    0.928787
+broken+years  0.25   0.5   0.05          0.001 0.127193 0.166300     0.126364      0.165538    0.927919
+broken+years  0.25   NaN   0.05          0.001 0.128159 0.167687     0.127391      0.167003    0.928273
+broken+years  0.40   0.5   0.00          0.001 0.128501 0.165300     0.127727      0.164683    0.927406
+broken+years  0.25   0.5   0.05          0.050 0.127374 0.166537     0.127886      0.166826    0.931639
+00:07:43 Selected Stage-A config: {'policy': 'broken+years', 'bw_q': 0.4, 'bw_v': 0.5, 'ridge': 0.05, 'wet_threshold': 0.001, 'val_MAE_m': 0.11303996663472185, 'val_RMSE_m': 0.15507381557382105, 'val_MAE_union_m': 0.11283991572334814, 'val_RMSE_union_m': 0.15490450526921312, 'val_extent_CSI': 0.9321916471176316}

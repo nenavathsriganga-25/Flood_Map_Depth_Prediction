@@ -1,0 +1,47 @@
+00:12:27 Loaded unet checkpoint, best epoch 0
+00:12:31 [1/20] Year1 Plan1 | valid 316,873 | MAE 0.215 RMSE 0.241 | union MAE 0.215 | CSI 0.851
+00:12:35 [2/20] Year1 Plan2 | valid 87,542 | MAE 0.043 RMSE 0.063 | union MAE 0.043 | CSI 0.988
+00:12:38 [3/20] Year1 Plan3 | valid 125,864 | MAE 0.021 RMSE 0.029 | union MAE 0.021 | CSI 0.990
+00:12:41 [4/20] Year1 Plan4 | valid 191,104 | MAE 0.061 RMSE 0.076 | union MAE 0.060 | CSI 0.956
+00:12:44 [5/20] Year1 Plan5 | valid 365,088 | MAE 0.722 RMSE 0.826 | union MAE 0.722 | CSI 0.615
+00:12:47 [6/20] Year1 Plan6 | valid 305,603 | MAE 0.069 RMSE 0.084 | union MAE 0.069 | CSI 0.962
+00:12:50 [7/20] Year1 Plan7 | valid 341,120 | MAE 0.046 RMSE 0.057 | union MAE 0.046 | CSI 0.983
+00:12:53 [8/20] Year1 Plan8 | valid 365,874 | MAE 0.028 RMSE 0.034 | union MAE 0.028 | CSI 0.988
+00:12:56 [9/20] Year1 Plan9 (FLAGGED) | valid 63,951 | MAE 2.169 RMSE 3.448 | union MAE 1.629 | CSI 0.164
+00:12:59 [10/20] Year1 Plan10 (FLAGGED) | valid 64,412 | MAE 2.258 RMSE 3.532 | union MAE 1.696 | CSI 0.158
+00:13:02 [11/20] Year2 Plan1 | valid 321,131 | MAE 0.299 RMSE 0.342 | union MAE 0.299 | CSI 0.803
+00:13:05 [12/20] Year2 Plan2 | valid 87,287 | MAE 0.010 RMSE 0.015 | union MAE 0.010 | CSI 0.996
+00:13:08 [13/20] Year2 Plan3 | valid 125,690 | MAE 0.011 RMSE 0.015 | union MAE 0.011 | CSI 0.993
+00:13:12 [14/20] Year2 Plan4 | valid 195,491 | MAE 0.140 RMSE 0.167 | union MAE 0.139 | CSI 0.905
+00:13:15 [15/20] Year2 Plan5 | valid 265,908 | MAE 0.244 RMSE 0.284 | union MAE 0.244 | CSI 0.808
+00:13:18 [16/20] Year2 Plan6 | valid 308,807 | MAE 0.026 RMSE 0.037 | union MAE 0.026 | CSI 0.974
+00:13:21 [17/20] Year2 Plan7 | valid 341,309 | MAE 0.044 RMSE 0.051 | union MAE 0.044 | CSI 0.978
+00:13:24 [18/20] Year2 Plan8 | valid 365,543 | MAE 0.054 RMSE 0.062 | union MAE 0.054 | CSI 0.981
+00:13:28 [19/20] Year2 Plan9 | valid 385,452 | MAE 0.061 RMSE 0.069 | union MAE 0.061 | CSI 0.981
+00:13:31 [20/20] Year2 Plan10 | valid 408,285 | MAE 0.069 RMSE 0.079 | union MAE 0.069 | CSI 0.976
+
+================ TEST RESULTS ================
+                            model        subset  valid_pixels  MAE_m  RMSE_m  MAE_union_m  RMSE_union_m  extent_CSI
+                             unet        all_20       5032334 0.1920  0.6159       0.3513        0.8960      0.8142
+                             unet consistent_18       4903971 0.1391  0.2650       0.1386        0.2644      0.9200
+DeepLabV3_original (uses GT mask)        all_20       5032334 1.1768  1.8354          NaN           NaN         NaN
+DeepLabV3_original (uses GT mask) consistent_18       4903971 1.1915  1.8536          NaN           NaN         NaN
+DeepLabV3_improved (uses GT mask)        all_20       5032334 1.2539  1.7884          NaN           NaN         NaN
+DeepLabV3_improved (uses GT mask) consistent_18       4903971 1.2693  1.8067          NaN           NaN         NaN
+     UNet_original (uses GT mask)        all_20       5032334 1.0963  1.6401          NaN           NaN         NaN
+     UNet_original (uses GT mask) consistent_18       4903971 1.1104  1.6556          NaN           NaN         NaN
+           UNet_v2 (uses GT mask)        all_20       5032334 1.0031  1.4835          NaN           NaN         NaN
+           UNet_v2 (uses GT mask) consistent_18       4903971 1.0043  1.4864          NaN           NaN         NaN
+
+Depth-wise MAE (m), all 20 cases, GT-valid pixels:
+model                       DeepLabV3_improved  DeepLabV3_original  UNet_original  UNet_v2   unet
+depth_range                                                                                      
+0-0.5m                                   1.448               1.127          1.293    1.137  0.125
+0.5-1m                                   0.959               0.642          0.840    0.794  0.188
+1-2m                                     0.320               0.199          0.350    0.554  0.185
+2-3m                                     0.745               1.055          0.673    0.794  0.409
+3-5m                                     2.129               2.435          1.495    1.045  0.161
+>5m                                      5.019               5.339          4.523    3.399  0.195
+HEC-RAS dry, predicted wet                 NaN                 NaN            NaN      NaN  1.505
+
+Saved results in /Users/shashikirannenavath/Downloads/Flood_Depth_Prediction/outputs/pg/unet
