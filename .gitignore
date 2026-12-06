@@ -1,0 +1,16 @@
+dataset/raw/dem/
+dataset/raw/depth/
+dataset/processed/
+*.tif
+*.tiff
+*.vrt
+*.npz
+*.npy
+*.pth
+*.pt
+outputs/**/predicted_tif/
+outputs/pg/pixel_predictions/
+metadata_backup_*/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
