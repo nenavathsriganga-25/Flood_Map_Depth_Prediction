@@ -30,7 +30,7 @@ Evaluation metrics: **MAE** and **RMSE** in metres, over every valid pixel of th
 
 ## Approach
 
-1. **Average depth by segmentation.** Each flood map was segmented into depth classes (0.25–0.5, 0.5–1, 1–2, 2–3, >3 m) to compute average depth per map and per class. This gives a summary, but not the depth at each pixel.
+1. **Average depth by segmentation** (`segmentation/`). Flood-map images were segmented by colour (OpenCV, k-means colour palette) into depth classes (0.25–0.5, 0.5–1, 1–2, 2–3, >3 m) to compute average depth per map and per class. This gives a summary, but not the depth at each pixel.
 2. **DeepLabV3 (MobileNetV3-Large).** Pixel-wise depth regression on 256 × 256 patches, with inputs x, y and log peak discharge.
 3. **U-Net.** An encoder–decoder with skip connections for finer spatial detail; an improved version (v2) used more patches and epochs.
 4. **Diagnosis.** Both networks predicted nearly constant depths (e.g. 1.0–1.5 m where HEC-RAS ranges 0–10 m), for four reasons:
@@ -84,6 +84,7 @@ These are reported separately, never silently removed.
 ├── evaluate_pg.py    # test evaluation, maps, depth-wise errors
 ├── README_PG.md      # detailed run guide for the PG pipeline
 ├── *.ipynb           # result notebooks; PG_Results_Demo.ipynb = pixel-wise demo
+├── segmentation/     # Step 1: colour-based segmentation of flood maps (OpenCV, k-means), masks and average depth
 ├── metadata/         # case list, raster validation, audit results
 ├── splits/           # train / validation / test cases
 ├── dataset/raw/discharge/   # hydrograph CSVs
@@ -97,7 +98,7 @@ The HEC-RAS depth rasters (~9 GB), the cached PG features and the trained model 
 
 ## How to run
 
-Requirements: Python 3.10, NumPy, pandas, SciPy, rasterio, Matplotlib, PyTorch, Torchvision, Jupyter.
+Requirements: Python 3.10, NumPy, pandas, SciPy, rasterio, Matplotlib, PyTorch, Torchvision, Jupyter (segmentation also uses OpenCV, scikit-learn and seaborn).
 
 ```bash
 python audit_dataset.py                    # check all rasters, flag inconsistent cases
