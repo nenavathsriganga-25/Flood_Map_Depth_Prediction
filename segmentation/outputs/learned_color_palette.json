@@ -1,0 +1,72 @@
+{
+  "Pale Mint": {
+    "depth_range": "< 0.5 m",
+    "rgb": [
+      220,
+      255,
+      238
+    ],
+    "tolerance": [
+      30,
+      15,
+      38
+    ],
+    "n_train_pixels": 263011
+  },
+  "Green": {
+    "depth_range": "0.5 - 1 m",
+    "rgb": [
+      56,
+      198,
+      95
+    ],
+    "tolerance": [
+      49,
+      60,
+      60
+    ],
+    "n_train_pixels": 449356
+  },
+  "Cyan": {
+    "depth_range": "1 - 2 m",
+    "rgb": [
+      15,
+      236,
+      234
+    ],
+    "tolerance": [
+      45,
+      23,
+      44
+    ],
+    "n_train_pixels": 612025
+  },
+  "Medium Blue": {
+    "depth_range": "2 - 3 m",
+    "rgb": [
+      46,
+      141,
+      229
+    ],
+    "tolerance": [
+      49,
+      46,
+      57
+    ],
+    "n_train_pixels": 263953
+  },
+  "Dark Blue": {
+    "depth_range": "> 3 m",
+    "rgb": [
+      1,
+      36,
+      218
+    ],
+    "tolerance": [
+      15,
+      19,
+      41
+    ],
+    "n_train_pixels": 463940
+  }
+}
